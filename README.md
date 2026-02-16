@@ -1,0 +1,2 @@
+# pingoshell
+Personal Quickshell
